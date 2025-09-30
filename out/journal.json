@@ -1,0 +1,13 @@
+[
+  {
+    "lastName": "Реброва",
+    "firstName": "Віолетта",
+    "birthDate": "2006-03-10",
+    "phone": "+380988122235",
+    "address": {
+      "street": "Хрещатик",
+      "building": "23",
+      "apartment": "2"
+    }
+  }
+]
